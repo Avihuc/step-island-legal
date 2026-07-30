@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StepQuest — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6; max-width: 720px; margin: 0 auto; padding: 24px 20px 64px;
+    color: #1a1a1a; background: #fff;
+  }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: #0b6bcb; }
+  .meta { color: #555; font-size: 0.95rem; margin: 0 0 8px; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e6e6; background: #121212; }
+    h2 { border-color: #333; }
+    .meta { color: #aaa; }
+    a { color: #6cb2ff; }
+  }
+</style>
+</head>
+<body>
+<h1>StepQuest (Step Island) — Privacy Policy</h1>
+<p class="meta"><strong>Effective date:</strong> 2026-07-27</p>
+<p class="meta"><strong>Contact:</strong> <a href="mailto:avihu.czapnik@gmail.com">avihu.czapnik@gmail.com</a></p>
+
+<p>StepQuest is a private step-tracking game shared between a small group of friends. This policy describes what data the app collects, why, and what happens to it.</p>
+
+<h2>Data we collect</h2>
+<ul>
+  <li><strong>Step counts.</strong> With your explicit permission, StepQuest reads your daily step totals from Android Health Connect (permissions: read steps, read historical health data, read health data in the background). We read step counts only — no other health data types. On devices without a Health Connect step writer, the app can count steps with the device's own step sensor (activity-recognition permission) while you play.</li>
+  <li><strong>Walking routes (optional).</strong> If you explicitly start route tracking in the Route tab, the app records your GPS location <strong>while tracking is on</strong> (while-in-use permission only — never in the background without an active, visible tracking session started by you). Routes are <strong>private to you</strong>: they are never shown to friends, and only walking-speed movement is kept.</li>
+  <li><strong>Contacts (optional).</strong> If you choose "find friends from your contacts," the app reads your address book <strong>on your device</strong> to show who you can invite. Only the email addresses are sent to our server — solely to check which of them already have an account — and they are not stored server-side. Contact names and photos never leave your device.</li>
+  <li><strong>Account information.</strong> When you sign in, we receive your email address, display name, and profile picture from your sign-in provider (Google).</li>
+  <li><strong>Game state.</strong> Your city's progress (buildings, coins, streaks), which is derived from your step counts.</li>
+  <li><strong>Push notification token.</strong> A device token used to send you game notifications (for example, when a friend passes you on the leaderboard).</li>
+</ul>
+
+<h2>How we use it</h2>
+<ul>
+  <li>Step counts are converted into in-game resources and shown — as daily and rolling totals — to the other members of your private friend group on shared leaderboards.</li>
+  <li>We use Health Connect data <strong>only</strong> to provide the app's core step-game functionality. We do <strong>not</strong> use it for advertising, do not sell it, do not share it with third parties beyond the storage provider below, and do not use it for any purpose unrelated to the game.</li>
+  <li>Location data is used only to draw your own route map and compute your walking distance. It is never shared with other users or third parties.</li>
+</ul>
+
+<h2>Where it lives</h2>
+<p>Data is stored with Supabase (our database provider) and protected by row-level security: only members of your own friend group can see your step totals and city — and <strong>nobody but you</strong> can access your routes. App developers can access stored data solely for operating and debugging the service.</p>
+
+<h2>What we don't do</h2>
+<ul>
+  <li>No advertising, no ad networks, no analytics brokers.</li>
+  <li>No selling or licensing of any data, ever.</li>
+  <li>No background location tracking — location is recorded only during a tracking session you started.</li>
+  <li>No collection of workouts, heart rate, sleep, or any Health Connect data type other than steps.</li>
+  <li>No uploading of your contact list — matching happens against emails only, transiently.</li>
+</ul>
+
+<h2>Your controls</h2>
+<ul>
+  <li>You can revoke Health Connect, location, or contacts permissions at any time in your device settings; the app then stops reading that data.</li>
+  <li>Route tracking only ever runs after you press start, and stops when you press stop or leave the app.</li>
+  <li>You can request deletion of your account and all associated data by contacting us at the email above; deletion is completed within 30 days.</li>
+  <li>Uninstalling the app stops all data collection from your device.</li>
+</ul>
+
+<h2>Children</h2>
+<p>StepQuest is intended for adults (a private friend group) and is not directed at children under 13.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes materially, we will notify users inside the app before the change takes effect.</p>
+</body>
+</html>
